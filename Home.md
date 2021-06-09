@@ -27,24 +27,24 @@ This game currently requires a machine running at at least 8mhz, so unfortunatel
 
 ## TODO
 
-- hit test player against saucers
-- hit test player missiles against saucers
-- add small saucers
-- have saucers aim at player (in progress)
-- when respawning level, add another asteroid
-- extra lives
-- game over when ships are gone
-- general difficulty ramp up as score goes up
-- num ships display
-- attract mode
-- allow quitting program
-- add hyperspace
-- sound
-- move C code into ASM
-- joystick support
-- fix problems with keyboard controls
+- [ ] hit test player against saucers
+- [ ] hit test player missiles against saucers
+- [ ] add small saucers
+- [ ] have saucers aim at player **(in progress)**
+- [ ] when respawning level, add another asteroid
+- [ ] extra lives
+- [ ] game over when ships are gone
+- [ ] general difficulty ramp up as score goes up
+- [ ] num ships display
+- [ ] attract mode
+- [ ] allow quitting program
+- [ ] add hyperspace
+- [ ] sound
+- [ ] move C code into ASM
+- [ ] joystick support
+- [ ] fix problems with keyboard controls
 
 OPTIONAL
-- color/B&W toggle?
-- high scores
-- look at additional line drawing performance improvements (reference https://fadden.com/apple2/misc.html#linedraw)
+- [ ] color/B&W toggle?
+- [ ] high scores
+- [ ] look at additional line drawing performance improvements (reference https://fadden.com/apple2/misc.html#linedraw)
