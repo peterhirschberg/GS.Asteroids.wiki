@@ -15,11 +15,11 @@ Special thanks to Jeremy Rand for his invaluable help and advice, his [build pip
 
 **SPACE** - fire / respawn
 
-
-
 **P** - toggle pause
 
-_Note there is no way to quit the game yet short of resetting the machine. Working on it. :-/_
+Note that due to hardware limitations on the GS, you cannot fire and thrust at the same time. Thrust and fire also use the machine's key repeat settings. It's weird, I know. I will look into joystick support to try and get around this somewhat.
+
+_Also note there is no way to quit the game yet short of resetting the machine. Working on it. :-/_
 
 ## Hardware requirements
 
