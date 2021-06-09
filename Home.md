@@ -23,5 +23,25 @@ _Note there is no way to quit the game yet short of resetting the machine. Worki
 
 ## Hardware requirements
 
-This game requires a machine running at at least 8mhz, so unfortunately an accelerator card is required. It will throttle itself above 8mhz so if you are running it in an emulator, just set it for "Unlimited".
+This game currently requires a machine running at at least 8mhz, so unfortunately an accelerator card is required. It will throttle itself above 8mhz so if you are running it in an emulator, just set it for "Unlimited".
 
+## TODO
+
+- hit test player against saucers
+- add small saucers
+- have saucers aim at player
+- when respawning level, add another asteroid
+- extra lives
+- game over when ships are gone
+- general difficulty ramp up as score goes up
+- num ships display
+- attract mode
+- allow quitting program
+- add hyperspace
+- sound
+- move C code into ASM
+
+OPTIONAL
+- color/B&W toggle?
+- high scores
+- look at additional line drawing performance improvements
