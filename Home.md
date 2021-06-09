@@ -47,4 +47,4 @@ This game currently requires a machine running at at least 8mhz, so unfortunatel
 OPTIONAL
 - color/B&W toggle?
 - high scores
-- look at additional line drawing performance improvements
+- look at additional line drawing performance improvements (reference https://fadden.com/apple2/misc.html#linedraw)
