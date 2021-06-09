@@ -29,7 +29,7 @@ This game currently requires a machine running at at least 8mhz, so unfortunatel
 
 - hit test player against saucers
 - add small saucers
-- have saucers aim at player
+- have saucers aim at player (in progress)
 - when respawning level, add another asteroid
 - extra lives
 - game over when ships are gone
@@ -40,6 +40,8 @@ This game currently requires a machine running at at least 8mhz, so unfortunatel
 - add hyperspace
 - sound
 - move C code into ASM
+- joystick support
+- fix problems with keyboard controls
 
 OPTIONAL
 - color/B&W toggle?
