@@ -43,6 +43,7 @@ This game currently requires a machine running at at least 8mhz, so unfortunatel
 - [ ] move C code into ASM
 - [ ] joystick support
 - [ ] fix problems with keyboard controls
+- [ ] generate a random number lookup table
 
 OPTIONAL
 - [ ] color/B&W toggle?
