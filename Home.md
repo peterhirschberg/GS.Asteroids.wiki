@@ -17,6 +17,8 @@ Special thanks to Jeremy Rand for his invaluable help and advice, his [build pip
 
 **P** - toggle pause
 
+**Q** - Quit game
+
 Note that due to hardware limitations on the GS, you cannot fire and thrust at the same time. Thrust and fire also use the machine's key repeat settings. It's weird, I know. I will look into joystick support to try and get around this somewhat.
 
 _Also note there is no way to quit the game yet short of resetting the machine. Working on it. :-/_
@@ -30,14 +32,14 @@ This game currently requires a machine running at at least 8mhz, so unfortunatel
 - [ ] hit test player against saucers
 - [ ] hit test player missiles against saucers
 - [ ] add small saucers
-- [ ] have saucers aim at player **(in progress)**
+- [ ] have saucers aim at player **(IN PROGRESS)**
 - [ ] when respawning level, add another asteroid
 - [ ] extra lives
 - [ ] game over when ships are gone
 - [ ] general difficulty ramp up as score goes up
 - [ ] num ships display
 - [ ] attract mode
-- [ ] allow quitting program
+- [X] allow quitting program
 - [ ] add hyperspace
 - [ ] sound
 - [ ] move C code into ASM
