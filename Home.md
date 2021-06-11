@@ -28,8 +28,8 @@ This game currently requires a machine running at at least 8mhz, so unfortunatel
 
 ## TODO
 
-- [ ] hit test player against saucers
-- [ ] hit test player missiles against saucers
+- [X] hit test player against saucers
+- [X] hit test player missiles against saucers
 - [ ] add small saucers
 - [X] have saucers aim at player
 - [ ] when respawning level, add another asteroid
