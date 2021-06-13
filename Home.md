@@ -38,7 +38,7 @@ This game currently requires a machine running at at least 8mhz, so unfortunatel
 - [ ] extra lives
 - [ ] game over when ships are gone
 - [ ] general difficulty ramp up as score goes up
-- [ ] num ships display
+- [X] num ships display
 - [ ] attract mode
 - [X] allow quitting program
 - [ ] add hyperspace
