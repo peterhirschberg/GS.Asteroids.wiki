@@ -34,7 +34,7 @@ This game currently requires a machine running at at least 8mhz, so unfortunatel
 - [X] hit test player missiles against saucers
 - [ ] add small saucers
 - [X] have saucers aim at player
-- [ ] when respawning level, add another asteroid
+- [X] when respawning level, add another asteroid
 - [ ] extra lives
 - [ ] game over when ships are gone
 - [ ] general difficulty ramp up as score goes up
