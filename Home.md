@@ -15,7 +15,7 @@ Special thanks to Jeremy Rand for his invaluable help and advice, his [build pip
 
 **ENTER** - thrust
 
-**SPACE** - fire / respawn
+**SPACE** - fire / respawn / start game
 
 **P** - toggle pause
 
@@ -32,14 +32,14 @@ This game currently requires a machine running at at least 8mhz, so unfortunatel
 
 - [X] hit test player against saucers
 - [X] hit test player missiles against saucers
-- [ ] add small saucers
+- [X] add small saucers
 - [X] have saucers aim at player
 - [X] when respawning level, add another asteroid
 - [ ] extra lives
 - [ ] game over when ships are gone
 - [ ] general difficulty ramp up as score goes up
 - [X] num ships display
-- [ ] attract mode
+- [X] attract mode
 - [X] allow quitting program
 - [ ] add hyperspace
 - [X] sound ***(mostly done)***
