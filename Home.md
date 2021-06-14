@@ -36,7 +36,7 @@ This game currently requires a machine running at at least 8mhz, so unfortunatel
 - [X] have saucers aim at player
 - [X] when respawning level, add another asteroid
 - [ ] extra lives
-- [ ] game over when ships are gone
+- [X] game over when ships are gone
 - [ ] general difficulty ramp up as score goes up
 - [X] num ships display
 - [X] attract mode
