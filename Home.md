@@ -17,9 +17,11 @@ Special thanks to Jeremy Rand for his invaluable help and advice, his [build pip
 
 **SPACE** - fire / respawn / start game
 
+**H** - hyperspace
+
 **P** - toggle pause
 
-**Q** - Quit game
+**Q** - quit game
 
 Note that due to hardware limitations on the GS, you cannot fire and thrust at the same time. Thrust and fire also use the machine's key repeat settings. It's weird, I know. I will look into joystick support to try and get around this somewhat.
 
@@ -42,7 +44,7 @@ This game currently requires a machine running at at least 8mhz, so unfortunatel
 - [X] num ships display
 - [X] attract mode
 - [X] allow quitting program
-- [ ] add hyperspace
+- [X] add hyperspace
 - [X] sound ***(mostly done)***
 - [ ] move remaining C code into ASM
 - [ ] joystick support
