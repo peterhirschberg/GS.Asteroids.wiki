@@ -48,6 +48,7 @@ This game currently requires a machine running at at least 8mhz, so unfortunatel
 - [ ] joystick support
 - [ ] fix problems with keyboard controls
 - [ ] generate a random number lookup table
+- [ ] pause/unpause looped sounds when game is paused
 
 OPTIONAL
 - [ ] color/B&W toggle?
