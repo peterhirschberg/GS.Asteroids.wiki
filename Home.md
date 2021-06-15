@@ -6,7 +6,7 @@
 
 Special thanks to Jeremy Rand for his invaluable help and advice, his [build pipeline](https://github.com/jeremysrand/Apple2BuildPipeline), and his inspiring Centipede clone "[BuGS](https://github.com/jeremysrand/BuGS)".
 
-##### **GS.Asteroid uses sound code from Jeremy's [BuGS](https://github.com/jeremysrand/BuGS) project.**
+##### **GS.Asteroids uses sound code from Jeremy's [BuGS](https://github.com/jeremysrand/BuGS) project.**
 
 ## Keys
 **OPTION** - rotate left
@@ -33,7 +33,7 @@ This game currently requires a machine running at at least 8mhz, so unfortunatel
 - [X] hit test player against saucers
 - [X] hit test player missiles against saucers
 - [X] add small saucers
-- [ ] Base small/large saucer selection on score, etc
+- [X] Base small/large saucer selection on score, etc
 - [X] have saucers aim at player
 - [X] when respawning level, add another asteroid
 - [ ] extra lives
