@@ -51,6 +51,8 @@ This game currently requires a machine running at at least 8mhz, so unfortunatel
 - [ ] fix problems with keyboard controls
 - [ ] generate a random number lookup table
 - [ ] pause/unpause looped sounds when game is paused
+- [ ] add intro screen
+
 
 OPTIONAL
 - [ ] color/B&W toggle?
