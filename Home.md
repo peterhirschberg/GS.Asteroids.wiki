@@ -45,7 +45,7 @@ This game currently requires a machine running at at least 8mhz, so unfortunatel
 - [X] attract mode
 - [X] allow quitting program
 - [X] add hyperspace
-- [X] sound ***(mostly done)***
+- [X] sound
 - [ ] move remaining C code into ASM
 - [ ] joystick support
 - [ ] fix problems with keyboard controls
