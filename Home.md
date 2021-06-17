@@ -49,12 +49,12 @@ This game currently requires a machine running at at least 8mhz, so unfortunatel
 - [ ] move remaining C code into ASM
 - [ ] joystick support
 - [ ] fix problems with keyboard controls
-- [ ] generate a random number lookup table
 - [ ] pause/unpause looped sounds when game is paused
-- [ ] add intro screen
+- [X] add intro screen
 
 
 OPTIONAL
+- [ ] generate a random number lookup table
 - [ ] color/B&W toggle?
 - [ ] high scores
 - [ ] look at additional line drawing performance improvements (reference https://fadden.com/apple2/misc.html#linedraw and https://skunkworks.kangaroopunch.com/skunkworks/joeylib/-/blob/master/joeylib/src/jIIgs.asm#L382)
