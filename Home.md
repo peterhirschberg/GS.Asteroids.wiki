@@ -46,14 +46,13 @@ This game currently requires a machine running at at least 8mhz, so unfortunatel
 - [X] allow quitting program
 - [X] add hyperspace
 - [X] sound
-- [ ] move remaining C code into ASM
 - [ ] joystick support
-- [ ] fix problems with keyboard controls
 - [ ] pause/unpause looped sounds when game is paused
 - [X] add intro screen
 
 
 OPTIONAL
+- [ ] move remaining C code into ASM
 - [ ] generate a random number lookup table
 - [ ] color/B&W toggle?
 - [ ] high scores
