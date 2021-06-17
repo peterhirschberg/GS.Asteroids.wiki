@@ -40,7 +40,7 @@ This game currently requires a machine running at at least 8mhz, so unfortunatel
 - [X] when respawning level, add another asteroid
 - [X] extra lives
 - [X] game over when ships are gone
-- [ ] general difficulty ramp up as score goes up
+- [X] general difficulty ramp up as score goes up
 - [X] num ships display
 - [X] attract mode
 - [X] allow quitting program
