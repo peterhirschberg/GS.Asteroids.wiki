@@ -19,6 +19,10 @@ Special thanks to Jeremy Rand for his invaluable help and advice, his [build pip
 
 **H** - hyperspace
 
+**Q** - quit game
+
+**T** - toggle translucent vectors
+
 **P** - toggle pause
 
 **Q** - quit game
