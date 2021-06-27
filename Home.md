@@ -40,6 +40,7 @@ GS Asteroids has two graphics modes that you can toggle between:
 
 - [ ] improve look of "fast mode" player ship
 - [ ] FIX CRASH ON EXIT
+- [ ] reduce flicker, esp in fast mode
 - [X] hit test player against saucers
 - [X] hit test player missiles against saucers
 - [X] add small saucers
