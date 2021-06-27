@@ -65,4 +65,4 @@ FUTURE
 - [ ] generate a random number lookup table
 - [ ] color/B&W toggle?
 - [ ] high scores
-- [ ] look at additional line drawing performance improvements (reference https://fadden.com/apple2/misc.html#linedraw and https://skunkworks.kangaroopunch.com/skunkworks/joeylib/-/blob/master/joeylib/src/jIIgs.asm#L382)
+
